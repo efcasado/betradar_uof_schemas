@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.6](https://github.com/efcasado/betradar_uof_schemas/compare/v0.3.5...v0.3.6) (2026-12-28)
+
+
+### Dependencies
+
+* **ci:** bump dorny/test-reporter from 3.3.1 to 3.3.3 ([#62](https://github.com/efcasado/betradar_uof_schemas/issues/62)) ([6adb696](https://github.com/efcasado/betradar_uof_schemas/commit/6adb6961770e44c99df004096c7bec81d19067c4))
+* **ci:** bump jdx/mise-action from 5.5.0 to 5.7.0 ([#63](https://github.com/efcasado/betradar_uof_schemas/issues/63)) ([d975d48](https://github.com/efcasado/betradar_uof_schemas/commit/d975d4824600ebc687cdb9a8b67246ab04b32691))
+
 ## [0.3.5](https://github.com/efcasado/betradar_uof_schemas/compare/v0.3.4...v0.3.5) (2026-12-24)
 
 
